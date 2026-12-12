@@ -35,7 +35,7 @@ Learners who know basic web development and Git and want to understand how Verce
 | 015 | [Project Settings and Vercel Json](chapters/015-project-settings-and-vercel-json.md) | Complete (examples; exercises solved) |
 | 016 | [Programmatic Project Configuration with Vercel TS](chapters/016-programmatic-project-configuration-with-vercel-ts.md) | Complete (examples; exercises solved) |
 | 017 | [Routing Redirects Rewrites and Headers](chapters/017-routing-redirects-rewrites-and-headers.md) | Complete (examples; exercises solved) |
-| 018 | [Vercel Functions Fundamentals](chapters/018-vercel-functions-fundamentals.md) | Planned |
+| 018 | [Vercel Functions Fundamentals](chapters/018-vercel-functions-fundamentals.md) | Complete (examples; exercises solved) |
 | 019 | [Function Runtimes and Node Versions](chapters/019-function-runtimes-and-node-versions.md) | Planned |
 | 020 | [API Routes Requests Responses and Validation](chapters/020-api-routes-requests-responses-and-validation.md) | Planned |
 | 021 | [Function Regions Limits and Resource Settings](chapters/021-function-regions-limits-and-resource-settings.md) | Planned |
