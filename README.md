@@ -29,7 +29,7 @@ Learners who know basic web development and Git and want to understand how Verce
 | 009 | [Preview Deployments and Pull Request Workflows](chapters/009-preview-deployments-and-pull-request-workflows.md) | Complete (examples; exercises solved) |
 | 010 | [Production Deployments Promotion and Rollback](chapters/010-production-deployments-promotion-and-rollback.md) | Complete (examples; exercises solved) |
 | 011 | [Custom Domains and DNS](chapters/011-custom-domains-and-dns.md) | Complete (examples; exercises solved) |
-| 012 | [Environment Variables and Secrets](chapters/012-environment-variables-and-secrets.md) | Planned |
+| 012 | [Environment Variables and Secrets](chapters/012-environment-variables-and-secrets.md) | Complete (examples; exercises solved) |
 | 013 | [Local Development with Vercel CLI](chapters/013-local-development-with-vercel-cli.md) | Planned |
 | 014 | [Static Files and Public Assets](chapters/014-static-files-and-public-assets.md) | Planned |
 | 015 | [Project Settings and Vercel Json](chapters/015-project-settings-and-vercel-json.md) | Planned |
