@@ -20,8 +20,8 @@ Learners who know basic web development and Git and want to understand how Verce
 |---:|---|---|
 | 001 | [Vercel and Web Deployment Foundations](chapters/001-vercel-and-web-deployment-foundations.md) | Complete |
 | 002 | [Accounts Teams and Projects](chapters/002-accounts-teams-and-projects.md) | Complete (1,441 words; solved exercises) |
-| 003 | [Vercel CLI Installation and Authentication](chapters/003-vercel-cli-installation-and-authentication.md) | Complete (examples; exercises solved) |
-| 004 | [Importing and Connecting Git Repositories](chapters/004-importing-and-connecting-git-repositories.md) | Planned |
+| 003 | [Vercel CLI Installation and Authentication](chapters/003-vercel-cli-installation-and-authentication.md) | Complete (1,377 words; solved exercises) |
+| 004 | [Importing and Connecting Git Repositories](chapters/004-importing-and-connecting-git-repositories.md) | Complete (examples; exercises solved) |
 | 005 | [Framework Detection and Presets](chapters/005-framework-detection-and-presets.md) | Planned |
 | 006 | [Project Root Directories and Monorepos](chapters/006-project-root-directories-and-monorepos.md) | Planned |
 | 007 | [Build Commands and Output Configuration](chapters/007-build-commands-and-output-configuration.md) | Planned |
