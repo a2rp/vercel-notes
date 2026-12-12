@@ -46,7 +46,7 @@ Learners who know basic web development and Git and want to understand how Verce
 | 026 | [Image Optimization](chapters/026-image-optimization.md) | Complete (examples; exercises solved) |
 | 027 | [Data Storage and Marketplace Integrations](chapters/027-data-storage-and-marketplace-integrations.md) | Complete (examples; exercises solved) |
 | 028 | [Vercel Blob and Object Storage](chapters/028-vercel-blob-and-object-storage.md) | Complete (examples; exercises solved) |
-| 029 | [Cron Jobs and Scheduled Functions](chapters/029-cron-jobs-and-scheduled-functions.md) | Planned |
+| 029 | [Cron Jobs and Scheduled Functions](chapters/029-cron-jobs-and-scheduled-functions.md) | Complete (examples; exercises solved) |
 | 030 | [Queues and Asynchronous Workflows](chapters/030-queues-and-asynchronous-workflows.md) | Planned |
 | 031 | [Web Analytics](chapters/031-web-analytics.md) | Planned |
 | 032 | [Speed Insights and Core Web Vitals](chapters/032-speed-insights-and-core-web-vitals.md) | Planned |
