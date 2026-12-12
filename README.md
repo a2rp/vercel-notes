@@ -54,7 +54,7 @@ Learners who know basic web development and Git and want to understand how Verce
 | 034 | [Firewall Rate Limiting and Abuse Controls](chapters/034-firewall-rate-limiting-and-abuse-controls.md) | Complete (examples; exercises solved) |
 | 035 | [Deployment Protection and Preview Access](chapters/035-deployment-protection-and-preview-access.md) | Complete (examples; exercises solved) |
 | 036 | [Securing Projects and Sensitive Data](chapters/036-securing-projects-and-sensitive-data.md) | Complete (examples; exercises solved) |
-| 037 | [Team Access Roles and Tokens](chapters/037-team-access-roles-and-tokens.md) | Planned |
+| 037 | [Team Access Roles and Tokens](chapters/037-team-access-roles-and-tokens.md) | Complete (examples; exercises solved) |
 | 038 | [Git Settings Deploy Hooks and Webhooks](chapters/038-git-settings-deploy-hooks-and-webhooks.md) | Planned |
 | 039 | [CI CD and External Deployment Workflows](chapters/039-ci-cd-and-external-deployment-workflows.md) | Planned |
 | 040 | [Vercel CLI Advanced Workflows and Rest API](chapters/040-vercel-cli-advanced-workflows-and-rest-api.md) | Planned |
