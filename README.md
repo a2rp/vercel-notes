@@ -45,7 +45,7 @@ Learners who know basic web development and Git and want to understand how Verce
 | 025 | [Framework Caching and Incremental Static Regeneration](chapters/025-framework-caching-and-incremental-static-regeneration.md) | Complete (examples; exercises solved) |
 | 026 | [Image Optimization](chapters/026-image-optimization.md) | Complete (examples; exercises solved) |
 | 027 | [Data Storage and Marketplace Integrations](chapters/027-data-storage-and-marketplace-integrations.md) | Complete (examples; exercises solved) |
-| 028 | [Vercel Blob and Object Storage](chapters/028-vercel-blob-and-object-storage.md) | Planned |
+| 028 | [Vercel Blob and Object Storage](chapters/028-vercel-blob-and-object-storage.md) | Complete (examples; exercises solved) |
 | 029 | [Cron Jobs and Scheduled Functions](chapters/029-cron-jobs-and-scheduled-functions.md) | Planned |
 | 030 | [Queues and Asynchronous Workflows](chapters/030-queues-and-asynchronous-workflows.md) | Planned |
 | 031 | [Web Analytics](chapters/031-web-analytics.md) | Planned |
