@@ -61,7 +61,7 @@ Learners who know basic web development and Git and want to understand how Verce
 | 041 | [Integrations and Vercel Marketplace](chapters/041-integrations-and-vercel-marketplace.md) | Complete (examples; exercises solved) |
 | 042 | [Collaboration Comments and Project Workflows](chapters/042-collaboration-comments-and-project-workflows.md) | Complete (examples; exercises solved) |
 | 043 | [Troubleshooting Builds Routes and Deployments](chapters/043-troubleshooting-builds-routes-and-deployments.md) | Complete (examples; exercises solved) |
-| 044 | [Testing Quality Checks and Release Readiness](chapters/044-testing-quality-checks-and-release-readiness.md) | Planned |
+| 044 | [Testing Quality Checks and Release Readiness](chapters/044-testing-quality-checks-and-release-readiness.md) | Complete (examples; exercises solved) |
 | 045 | [Performance Cost and Usage Management](chapters/045-performance-cost-and-usage-management.md) | Planned |
 | 046 | [Capstone from Git Commit to Production](chapters/046-capstone-from-git-commit-to-production.md) | Planned |
 | 047 | [Glossary and Command Reference](chapters/047-glossary-and-command-reference.md) | Planned |
