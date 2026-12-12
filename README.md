@@ -59,7 +59,7 @@ Learners who know basic web development and Git and want to understand how Verce
 | 039 | [CI CD and External Deployment Workflows](chapters/039-ci-cd-and-external-deployment-workflows.md) | Complete (examples; exercises solved) |
 | 040 | [Vercel CLI Advanced Workflows and Rest API](chapters/040-vercel-cli-advanced-workflows-and-rest-api.md) | Complete (examples; exercises solved) |
 | 041 | [Integrations and Vercel Marketplace](chapters/041-integrations-and-vercel-marketplace.md) | Complete (examples; exercises solved) |
-| 042 | [Collaboration Comments and Project Workflows](chapters/042-collaboration-comments-and-project-workflows.md) | Planned |
+| 042 | [Collaboration Comments and Project Workflows](chapters/042-collaboration-comments-and-project-workflows.md) | Complete (examples; exercises solved) |
 | 043 | [Troubleshooting Builds Routes and Deployments](chapters/043-troubleshooting-builds-routes-and-deployments.md) | Planned |
 | 044 | [Testing Quality Checks and Release Readiness](chapters/044-testing-quality-checks-and-release-readiness.md) | Planned |
 | 045 | [Performance Cost and Usage Management](chapters/045-performance-cost-and-usage-management.md) | Planned |
