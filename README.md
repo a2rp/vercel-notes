@@ -25,8 +25,8 @@ Learners who know basic web development and Git and want to understand how Verce
 | 005 | [Framework Detection and Presets](chapters/005-framework-detection-and-presets.md) | Complete (1,497 words; solved exercises) |
 | 006 | [Project Root Directories and Monorepos](chapters/006-project-root-directories-and-monorepos.md) | Complete (1,385 words; solved exercises) |
 | 007 | [Build Commands and Output Configuration](chapters/007-build-commands-and-output-configuration.md) | Complete (1,376 words; solved exercises) |
-| 008 | [Deployment Lifecycle and Build Logs](chapters/008-deployment-lifecycle-and-build-logs.md) | Complete (examples; exercises solved) |
-| 009 | [Preview Deployments and Pull Request Workflows](chapters/009-preview-deployments-and-pull-request-workflows.md) | Planned |
+| 008 | [Deployment Lifecycle and Build Logs](chapters/008-deployment-lifecycle-and-build-logs.md) | Complete (1,454 words; solved exercises) |
+| 009 | [Preview Deployments and Pull Request Workflows](chapters/009-preview-deployments-and-pull-request-workflows.md) | Complete (examples; exercises solved) |
 | 010 | [Production Deployments Promotion and Rollback](chapters/010-production-deployments-promotion-and-rollback.md) | Planned |
 | 011 | [Custom Domains and DNS](chapters/011-custom-domains-and-dns.md) | Planned |
 | 012 | [Environment Variables and Secrets](chapters/012-environment-variables-and-secrets.md) | Planned |
