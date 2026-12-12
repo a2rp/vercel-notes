@@ -31,7 +31,7 @@ Learners who know basic web development and Git and want to understand how Verce
 | 011 | [Custom Domains and DNS](chapters/011-custom-domains-and-dns.md) | Complete (examples; exercises solved) |
 | 012 | [Environment Variables and Secrets](chapters/012-environment-variables-and-secrets.md) | Complete (examples; exercises solved) |
 | 013 | [Local Development with Vercel CLI](chapters/013-local-development-with-vercel-cli.md) | Complete (examples; exercises solved) |
-| 014 | [Static Files and Public Assets](chapters/014-static-files-and-public-assets.md) | Planned |
+| 014 | [Static Files and Public Assets](chapters/014-static-files-and-public-assets.md) | Complete (examples; exercises solved) |
 | 015 | [Project Settings and Vercel Json](chapters/015-project-settings-and-vercel-json.md) | Planned |
 | 016 | [Programmatic Project Configuration with Vercel TS](chapters/016-programmatic-project-configuration-with-vercel-ts.md) | Planned |
 | 017 | [Routing Redirects Rewrites and Headers](chapters/017-routing-redirects-rewrites-and-headers.md) | Planned |
