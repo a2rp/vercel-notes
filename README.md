@@ -41,7 +41,7 @@ Learners who know basic web development and Git and want to understand how Verce
 | 021 | [Function Regions Limits and Resource Settings](chapters/021-function-regions-limits-and-resource-settings.md) | Complete (examples; exercises solved) |
 | 022 | [Streaming Background Work and Waituntil](chapters/022-streaming-background-work-and-waituntil.md) | Complete (examples; exercises solved) |
 | 023 | [Edge Runtime and Request Interception](chapters/023-edge-runtime-and-request-interception.md) | Complete (examples; exercises solved) |
-| 024 | [CDN Caching and Cache Headers](chapters/024-cdn-caching-and-cache-headers.md) | Planned |
+| 024 | [CDN Caching and Cache Headers](chapters/024-cdn-caching-and-cache-headers.md) | Complete (examples; exercises solved) |
 | 025 | [Framework Caching and Incremental Static Regeneration](chapters/025-framework-caching-and-incremental-static-regeneration.md) | Planned |
 | 026 | [Image Optimization](chapters/026-image-optimization.md) | Planned |
 | 027 | [Data Storage and Marketplace Integrations](chapters/027-data-storage-and-marketplace-integrations.md) | Planned |
